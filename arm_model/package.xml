@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>arm_model</name>
+  <version>0.0.0</version>
+  <description>only urdf</description>
+  <maintainer email="a@a.com">me</maintainer>
+  <license>BSD</license>
+  <buildtool_depend>catkin</buildtool_depend>
+</package>
